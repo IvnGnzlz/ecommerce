@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: ecommerce-application
+
+server:
+  port: 8080
+
+jwt:
+  secret: ecommerce-secret-key-change-this-in-production-very-long
+  expiration: 900000
+
+storage:
+  type: s3
+  s3:
+    bucket: ${S3_BUCKET}
+    endpoint: ${S3_ENDPOINT}
+    region: ${AWS_REGION}
+    access-key: ${AWS_ACCESS_KEY}
+    secret-key: ${AWS_SECRET_KEY}
