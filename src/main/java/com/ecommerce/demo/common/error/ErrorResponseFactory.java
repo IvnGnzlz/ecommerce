@@ -7,7 +7,6 @@ import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Component;
 
 import com.ecommerce.demo.common.enums.ErrorCode;
-import com.ecommerce.demo.common.exception.ApiError;
 
 import jakarta.servlet.http.HttpServletRequest;
 

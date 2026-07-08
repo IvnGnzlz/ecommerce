@@ -1,4 +1,4 @@
-package com.ecommerce.demo.common.exception;
+package com.ecommerce.demo.common.error;
 
 import java.time.LocalDateTime;
 

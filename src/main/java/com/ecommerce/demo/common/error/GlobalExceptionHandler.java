@@ -6,7 +6,6 @@ import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 
 import com.ecommerce.demo.common.enums.ErrorCode;
-import com.ecommerce.demo.common.exception.ApiError;
 import com.ecommerce.demo.common.exception.BussinessException;
 import com.ecommerce.demo.common.exception.IntegrationException;
 import com.ecommerce.demo.common.exception.ResourceNotFoundException;
